@@ -392,7 +392,7 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: ac291e92597cc7e4c83788df1bbeb920, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::SceneLoader
-  sceneName: SampleScene
+  sceneName: Outside
 --- !u!1 &785254948
 GameObject:
   m_ObjectHideFlags: 0
