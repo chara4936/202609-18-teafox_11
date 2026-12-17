@@ -1351,7 +1351,7 @@ Transform:
   m_GameObject: {fileID: 164131898}
   serializedVersion: 2
   m_LocalRotation: {x: -0, y: 0.8123651, z: -0, w: 0.5831492}
-  m_LocalPosition: {x: 16.4, y: 3.4, z: 10.7}
+  m_LocalPosition: {x: -17.94, y: 3.4, z: 22.29}
   m_LocalScale: {x: 2.3, y: 2.5, z: 2.3}
   m_ConstrainProportionsScale: 0
   m_Children:
@@ -4756,7 +4756,7 @@ Transform:
   m_GameObject: {fileID: 537140587}
   serializedVersion: 2
   m_LocalRotation: {x: -0, y: -0, z: -0, w: 1}
-  m_LocalPosition: {x: -44.02964, y: 11.13, z: 50.61952}
+  m_LocalPosition: {x: -44.02964, y: 10.2, z: 50.61952}
   m_LocalScale: {x: 1, y: 1, z: 1}
   m_ConstrainProportionsScale: 0
   m_Children: []
@@ -6373,7 +6373,7 @@ MonoBehaviour:
   m_OnCullStateChanged:
     m_PersistentCalls:
       m_Calls: []
-  m_text: "E\uB97C \uB20C\uB7EC \uC0C1\uD638\uC791\uC6A9 "
+  m_text: "E\uB97C \uB20C\uB7EC \uC601\uD654\uAD00\uC5D0 \uB4E4\uC5B4\uAC00\uAE30"
   m_isRightToLeft: 0
   m_fontAsset: {fileID: 11400000, guid: bacbeded6e8e07d4c911f416734d6afb, type: 2}
   m_sharedMaterial: {fileID: 1301877828980238757, guid: bacbeded6e8e07d4c911f416734d6afb, type: 2}
@@ -11711,7 +11711,7 @@ GameObject:
   m_Icon: {fileID: 0}
   m_NavMeshLayer: 0
   m_StaticEditorFlags: 0
-  m_IsActive: 1
+  m_IsActive: 0
 --- !u!224 &1770266252
 RectTransform:
   m_ObjectHideFlags: 0
